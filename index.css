@@ -1,0 +1,69 @@
+.box {
+  position: relative;
+}
+
+.box1 {
+  position: relative;
+  z-index: -99;
+  border: solid;
+  height: 200px;
+  margin: 50px;
+}
+
+.box2 {
+  position: absolute;
+  z-index: -85;
+  background: greenyellow;
+  width: 20%;  
+  left: 65%;    /* pos*/
+  top: 25px;    /*  pos*/
+  height: 120px;
+  opacity: 0.9;
+}
+
+.box3 {
+  position: absolute;
+  z-index: -75;
+  background: blueviolet;
+  width: 70%;
+  height: 40px; 
+  left: 40px;    /* pos*/
+  top: 60px;     /* pos  */
+}
+
+.box4{
+    position: absolute;
+    z-index: 1;
+    border: solid;
+    height: 250px;
+    width: 90%;
+    margin: 50px;
+}
+
+.box5{
+    position: absolute;
+    z-index: -99;
+    background-color: blue;
+    width: 20%;  
+    left: 65%;    /* pos*/
+    top: 25px;    /*  pos*/
+    height: 120px;
+
+}
+
+.box6{
+    position: absolute;
+    z-index: -88;
+    background-color: blanchedalmond;
+    width: 70%;
+    height: 40px;
+    left: 30px;
+    top: 150px;
+}
+
+.box7{
+    position: absolute;
+    z-index: -75;
+    margin: 50px;
+    
+}
